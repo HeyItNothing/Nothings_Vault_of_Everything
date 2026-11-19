@@ -3,7 +3,7 @@
 	<info>
 		<name>Recluse</name>
 		<description>The Recluse class based on the Recluse from Elden Ring Nightreign.</description>
-		<update version="0.0.3">
+		<update version="0.0.4">
 			<file name="Class_Recluse.xml" url="https://raw.githubusercontent.com/HeyItNothing/Nothings_Vault_of_Everything/refs/heads/main/Nothings_Vault/Classes/Recluse/Class_Recluse.xml" />
 		</update>
 	</info>
@@ -77,7 +77,7 @@
 			<div element="ID_HIN_NVOE_CLASS_FEATURE_RECLUSE_SURPRISING_SPEED" />
 			<div element="ID_HIN_NVOE_CLASS_FEATURE_RECLUSE_SOULBLOOD_SONG" />
 			<div element="ID_HIN_NVOE_CLASS_FEATURE_RECLUSE_ELEMENTAL_EXPERIENCE" />
-			<div element="ID_HIN_ENVOE_CLASS_FEATURE_RECLUSE_DODGE_COUNTER" />
+			<div element="ID_HIN_NVOE_CLASS_FEATURE_RECLUSE_DODGE_COUNTER" />
 			<div element="ID_HIN_NVOE_CLASS_FEATURE_RECLUSE_EPIC_BOON" />
 			<div element="ID_HIN_NVOE_CLASS_FEATURE_RECLUSE_MASTER_OF_ELEMENTS" />
 		</description>
