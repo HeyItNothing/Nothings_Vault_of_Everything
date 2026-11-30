@@ -3,7 +3,7 @@
 	<info>
 		<name>Recluse</name>
 		<description>The Recluse class based on the Recluse from Elden Ring Nightreign.</description>
-		<update version="0.0.4">
+		<update version="0.0.5">
 			<file name="Class_Recluse.xml" url="https://raw.githubusercontent.com/HeyItNothing/Nothings_Vault_of_Everything/refs/heads/main/Nothings_Vault/Classes/Recluse/Class_Recluse.xml" />
 		</update>
 	</info>
@@ -159,12 +159,12 @@
 				<tr><td>Fire</td><td>Lightning</td><td>Radiant</td><td>Lightning Strike</td></tr>
 				</table>
 			</div>
-			<p>You can absorb an element 2 times per turn. Once as a Free Action, and the second time as a Bonus Action.</p>
+			<p>You can absorb an element 2 times per turn. Once without using an Action, and the second time as a Bonus Action.</p>
 			<p>If a Creature other than you recieves damage that is either Force, Fire, Lightning or Radiant, that Element lingers on them until the end of your next turn. (For example, if a creature is hit by an attack or spell that deals fire damage, the Fire Element will stay on that creature until you end your turn. This can happen before, while or after your turn).</p>
 			<p>A Creature can only have one Element lingering at a time. If a Creature is hit by another absorbable Element, the old Element will be replaced by the new one. (For example, if a creature is hit by an attack that deals radiant damage while the Fire Element was lingering on it, the Fire Element will be replaced by the Radiant Element).</p>
 		</description>
 		<sheet alt="Magic Cocktail">
-			<description>You can absorb one Element as a Free Action, you can absorb a second Element that turn as a Bonus Action. A Creature only holds one Element at a time.</description>
+			<description>You can absorb one Element without using an Action, you can absorb a second Element that turn as a Bonus Action. A Creature only holds one Element at a time.</description>
 		</sheet>
 		<spellcasting name="Magic Cocktails" ability="Intelligence" prepare="false">
 			<list>Magic Cocktails</list>
